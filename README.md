@@ -34,8 +34,8 @@ Regenerate: <code>python3 scripts/gen_demo_gif.py</code> · live capture: <a hre
 | **code** | 7,120 LOC |
 | **files** | 30 |
 | **size** | 608K |
-| **updated** | 2026-12-16T17:18:36Z UTC |
-| **history** | 151 samples in [`docs/metrics/`](docs/metrics/) |
+| **updated** | 2026-12-17T13:14:08Z UTC |
+| **history** | 152 samples in [`docs/metrics/`](docs/metrics/) |
 
 #### Top 7 languages
 
@@ -55,14 +55,14 @@ Regenerate: <code>python3 scripts/gen_demo_gif.py</code> · live capture: <a hre
 
 | Window | LOC Δ | Size Δ | Git +/− | Ready |
 |--------|------:|-------:|--------:|:-----:|
-| **1d** (today) | `0` | `+132B` | `+43/−42` | yes |
-| **3d** (3 days) | `0` | `+284B` | `+127/−124` | yes |
-| **1w** (1 week) | `0` | `+568B` | `+294/−287` | yes |
-| **2w** (2 weeks) | `0` | `+994B` | `+535/−522` | yes |
-| **1mo** (1 month) | `0` | `+2.0K` | `+1,178/−1,150` | yes |
-| **2mo** (2 months) | `0` | `+4.2K` | `+2,469/−2,406` | yes |
-| **6mo** (6 months) | `+7,120` | `+608.3K` | `+19,509/−7,181` | since birth |
-| **1y** (1 year) | `+7,120` | `+608.3K` | `+19,509/−7,181` | since birth |
+| **1d** (today) | `0` | `+152B` | `+39/−38` | yes |
+| **3d** (3 days) | `0` | `+288B` | `+126/−123` | yes |
+| **1w** (1 week) | `0` | `+572B` | `+288/−281` | yes |
+| **2w** (2 weeks) | `0` | `+1004B` | `+530/−517` | yes |
+| **1mo** (1 month) | `0` | `+2.1K` | `+1,217/−1,188` | yes |
+| **2mo** (2 months) | `0` | `+4.2K` | `+2,462/−2,399` | yes |
+| **6mo** (6 months) | `+7,120` | `+608.4K` | `+19,548/−7,219` | since birth |
+| **1y** (1 year) | `+7,120` | `+608.4K` | `+19,548/−7,219` | since birth |
 
 LOC/size Δ use committed samples in [`docs/metrics/samples.jsonl`](docs/metrics/samples.jsonl). If the repo is younger than a window, Ready shows **since birth** (full history). Git +/− is always from live `git log --shortstat`. Languages are the top 7 from the same sample as the TUI **languages** panel.
 
