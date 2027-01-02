@@ -1,12 +1,12 @@
 {
   "schema": "heim.metrics.v1",
-  "generated_at": "2027-01-01T15:01:34Z",
-  "generated_at_unix": 1798815694,
+  "generated_at": "2027-01-02T13:49:26Z",
+  "generated_at_unix": 1798897766,
   "current": {
-    "ts": 1798815694,
+    "ts": 1798897766,
     "code": 7120,
     "files": 30,
-    "size": 624089,
+    "size": 624160,
     "branch": "main"
   },
   "languages": [
@@ -69,9 +69,9 @@
       "ready": true,
       "rolling": true,
       "code": 0,
-      "size_bytes": 68,
-      "git_insertions": 0,
-      "git_deletions": 0,
+      "size_bytes": 139,
+      "git_insertions": 41,
+      "git_deletions": 40,
       "baseline_ts": 1798727901
     },
     {
@@ -81,10 +81,10 @@
       "ready": true,
       "rolling": true,
       "code": 0,
-      "size_bytes": 283,
-      "git_insertions": 121,
-      "git_deletions": 118,
-      "baseline_ts": 1798476498
+      "size_bytes": 287,
+      "git_insertions": 119,
+      "git_deletions": 116,
+      "baseline_ts": 1798556795
     },
     {
       "window": "1w",
@@ -93,10 +93,10 @@
       "ready": true,
       "rolling": true,
       "code": 0,
-      "size_bytes": 496,
-      "git_insertions": 253,
-      "git_deletions": 247,
-      "baseline_ts": 1798206968
+      "size_bytes": 490,
+      "git_insertions": 247,
+      "git_deletions": 241,
+      "baseline_ts": 1798290867
     },
     {
       "window": "2w",
@@ -105,10 +105,10 @@
       "ready": true,
       "rolling": true,
       "code": 0,
-      "size_bytes": 986,
-      "git_insertions": 550,
-      "git_deletions": 537,
-      "baseline_ts": 1797598412
+      "size_bytes": 987,
+      "git_insertions": 546,
+      "git_deletions": 533,
+      "baseline_ts": 1797682733
     },
     {
       "window": "1mo",
@@ -118,9 +118,9 @@
       "rolling": true,
       "code": 0,
       "size_bytes": 2134,
-      "git_insertions": 1213,
-      "git_deletions": 1184,
-      "baseline_ts": 1796179425
+      "git_insertions": 1210,
+      "git_deletions": 1181,
+      "baseline_ts": 1796283150
     },
     {
       "window": "2mo",
@@ -129,10 +129,10 @@
       "ready": true,
       "rolling": true,
       "code": 0,
-      "size_bytes": 4253,
-      "git_insertions": 2490,
-      "git_deletions": 2431,
-      "baseline_ts": 1793539822
+      "size_bytes": 4263,
+      "git_insertions": 2487,
+      "git_deletions": 2428,
+      "baseline_ts": 1793635334
     },
     {
       "window": "6mo",
@@ -141,9 +141,9 @@
       "ready": true,
       "rolling": false,
       "code": 7120,
-      "size_bytes": 624089,
-      "git_insertions": 20187,
-      "git_deletions": 7843,
+      "size_bytes": 624160,
+      "git_insertions": 20228,
+      "git_deletions": 7883,
       "baseline_ts": 1785088800
     },
     {
@@ -153,12 +153,12 @@
       "ready": true,
       "rolling": false,
       "code": 7120,
-      "size_bytes": 624089,
-      "git_insertions": 20187,
-      "git_deletions": 7843,
+      "size_bytes": 624160,
+      "git_insertions": 20228,
+      "git_deletions": 7883,
       "baseline_ts": 1785088800
     }
   ],
-  "samples": 167,
+  "samples": 168,
   "samples_path": "docs/metrics/samples.jsonl"
 }
